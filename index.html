@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Amor de Urso</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<audio id="whoosh" preload="auto">
+    <source src="assets/audio/whoosh.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="music" preload="auto" loop>
+    <source src="assets/audio/look-through-my-eyes.mp3" type="audio/mpeg">
+</audio>
+
+<div id="flash"></div>
+
+<section id="startScreen">
+
+    <img
+        src="assets/images/kenai.jpg"
+        alt="Kenai"
+        class="bg">
+
+    <div class="overlay"></div>
+
+    <div class="startContent">
+
+        <h1>
+            O AMOR QUE<br>
+            NOS TORNA<br>
+            IRMÃOS...
+        </h1>
+
+        <button id="startBtn">
+            🐾 VER NOSSA HISTÓRIA
+        </button>
+
+    </div>
+
+</section>
+
+<section id="finalScreen">
+
+    <img
+    src="assets/images/koda-kenai.jpg"
+    alt="Koda e Kenai"
+    class="bg">
+
+    <div class="overlayFinal"></div>
+
+    <div class="finalContent">
+
+        <h2>
+            AMOR DE URSO,<br>
+            AMOR DE IRMÃO.
+        </h2>
+
+        <div class="messageBox">
+
+            <p id="typedText"></p>
+
+            <span id="cursor">|</span>
+
+        </div>
+
+        <button id="musicBtn">⏸</button>
+
+        <div class="assinatura">Por: Paloma ♡</div>
+
+    </div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
